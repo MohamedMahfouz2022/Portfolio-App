@@ -18,7 +18,7 @@ export const metadata = createPageMetadata({
   path: "/resume",
 });
 
-const cvPath = "/Muhammad%20Mahfouz%20Moawad%20Hadib%20CV.pdf";
+const cvPath = "/Mohamed-Mahfouz-Frontend-Developer-CV.pdf";
 
 const projects = [
   {
