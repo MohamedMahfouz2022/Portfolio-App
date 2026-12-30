@@ -14,7 +14,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Resume",
   description:
-    "Resume of Muhammad Mahfouz Moawad, Front-End Developer: React and Next.js experience, education, selected projects, and responsive Arabic RTL work.",
+    "Resume of Mohamed Mahfouz Moawad, Front-End Developer: React and Next.js experience, education, selected projects, and responsive Arabic RTL work.",
   path: "/resume",
 });
 
@@ -71,10 +71,11 @@ const education = [
       "Built responsive websites with CSS Flexbox, Grid, and JavaScript; completed a Landing Page and Weather Journal App.",
   },
   {
-    title: "College of Technology and Industrial Education",
-    institution: "Bani Sweif, Egypt",
-    date: "Graduated 2020",
-    description: "Graduated with Excellence.",
+    title: "Faculty of Technology and Education, Beni Suef University",
+    institution: "Beni Suef, Egypt",
+    date: "2020 – 2024",
+    description:
+      "Bachelor of Industrial Education, Production Technology department. Very Good with Honors (80.56%). Graduation project: Excellent.",
   },
 ];
 
@@ -104,7 +105,7 @@ export default function ResumePage() {
           <div className="max-w-3xl">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-accent">Resume</p>
             <h1 id="resume-title" className="text-3xl font-bold leading-tight text-white sm:text-5xl">
-              Muhammad Mahfouz Moawad
+              Mohamed Mahfouz Moawad
             </h1>
             <p className="mt-3 text-lg font-medium text-white/75 sm:text-xl">
               Front-End Developer <span className="text-accent">·</span> React &amp; Next.js
@@ -116,7 +117,7 @@ export default function ResumePage() {
           <div className="flex shrink-0 flex-col gap-3 sm:flex-row lg:flex-col">
             <a
               href={cvPath}
-              download="Muhammad-Mahfouz-CV.pdf"
+              download="Mohamed-Mahfouz-Frontend-Developer-CV.pdf"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-bold text-primary transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               <FiDownload aria-hidden="true" className="text-lg" /> Download CV
