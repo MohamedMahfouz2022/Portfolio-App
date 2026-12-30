@@ -5,7 +5,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Contact",
   description:
-    "Contact Muhammad Mahfouz Moawad, Front-End Developer, about React, Next.js, or web projects. Email, phone, WhatsApp, and a contact form are available.",
+    "Contact Mohamed Mahfouz Moawad, Front-End Developer, about React, Next.js, or web projects. Email, phone, WhatsApp, and a contact form are available.",
   path: "/contact",
 });
 
