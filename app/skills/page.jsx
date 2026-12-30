@@ -12,7 +12,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Skills",
   description:
-    "Muhammad Mahfouz Moawad's front-end skills include React, Next.js, TypeScript, Tailwind CSS, accessibility, and responsive Arabic RTL development.",
+    "Mohamed Mahfouz Moawad's front-end skills include React, Next.js, TypeScript, Tailwind CSS, accessibility, and responsive Arabic RTL development.",
   path: "/skills",
 });
 
