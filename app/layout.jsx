@@ -30,7 +30,7 @@ export const metadata = {
         url: `${SITE_URL}/Coding-bro.png`,
         width: 2000,
         height: 2000,
-        alt: "Illustration representing Muhammad Mahfouz Moawad's web development portfolio",
+        alt: "Illustration representing Mohamed Mahfouz Moawad's web development portfolio",
       },
     ],
   },

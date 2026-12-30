@@ -9,7 +9,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Front-End Developer Portfolio",
   description:
-    "Muhammad Mahfouz Moawad is a Front-End Developer in Egypt building responsive React and Next.js websites, including Arabic RTL experiences.",
+    "Mohamed Mahfouz Moawad is a Front-End Developer in Egypt building responsive React and Next.js websites, including Arabic RTL experiences.",
   path: "/",
 });
 
@@ -25,7 +25,7 @@ export default function HomePage() {
             Front-End Developer · React &amp; Next.js
           </p>
           <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-            Hi, I&apos;m <span className="text-accent">Muhammad Mahfouz Moawad</span>
+            Hi, I&apos;m <span className="text-accent">Mohamed Mahfouz Moawad</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-white/70 sm:text-lg lg:mx-0">
             I build responsive web experiences, from Arabic RTL storefronts and restaurant ordering flows to polished landing pages. My work focuses on clear interfaces, thoughtful interactions, and reliable front-end foundations.
@@ -40,7 +40,7 @@ export default function HomePage() {
             </Link>
             <a
               href={cvPath}
-              download="Muhammad-Mahfouz-CV.pdf"
+              download="Mohamed-Mahfouz-Frontend-Developer-CV.pdf"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             >
               <FiDownload aria-hidden="true" /> Download CV
