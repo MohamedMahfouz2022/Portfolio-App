@@ -70,7 +70,7 @@ export default function HomePage() {
         <div className="order-1 mx-auto w-full max-w-[250px] sm:max-w-[340px] lg:order-2 lg:max-w-[420px]">
           <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#232329] p-3 shadow-2xl shadow-black/25 sm:rounded-[2rem] sm:p-6">
             <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-12 h-48 w-48 rounded-full bg-accent/15 blur-3xl" />
-            <div className="relative rounded-[1.5rem] bg-primary/50 p-2 sm:p-4">
+            <div className="relative rounded-[1.5rem] bg-[#050608] p-2 shadow-[0_0_36px_12px_rgba(5,6,8,0.8)] sm:p-4">
               <Photo />
             </div>
             <div className="relative mt-3 flex items-center justify-between gap-2 border-t border-white/10 px-1 pt-3 sm:mt-4 sm:gap-3 sm:px-2 sm:pt-4">
