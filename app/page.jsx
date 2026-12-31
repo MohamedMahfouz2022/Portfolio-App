@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowDownRight, FiArrowRight, FiDownload, FiMail } from "react-icons/fi";
-import Photo from "@/components/Photo";
+import HeroPortrait from "@/components/HeroPortrait";
 import Social from "@/components/Social";
 import { featuredProjects } from "@/lib/featuredProjects";
 import { createPageMetadata } from "@/lib/seo";
@@ -70,13 +70,13 @@ export default function HomePage() {
         <div className="order-1 mx-auto w-full max-w-[250px] sm:max-w-[340px] lg:order-2 lg:max-w-[420px]">
           <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#232329] p-3 shadow-2xl shadow-black/25 sm:rounded-[2rem] sm:p-6">
             <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-12 h-48 w-48 rounded-full bg-accent/15 blur-3xl" />
-            <div className="relative rounded-[1.5rem] bg-[#050608] p-2 shadow-[0_0_36px_12px_rgba(5,6,8,0.8)] sm:p-4">
-              <Photo />
+            <div className="relative rounded-[1.5rem] bg-primary/50 p-2 sm:p-4">
+              <HeroPortrait />
             </div>
             <div className="relative mt-3 flex items-center justify-between gap-2 border-t border-white/10 px-1 pt-3 sm:mt-4 sm:gap-3 sm:px-2 sm:pt-4">
               <div className="min-w-0">
-                <p className="text-[11px] font-semibold leading-tight text-white sm:text-sm">Web experiences with purpose</p>
-                <p className="mt-0.5 text-[10px] leading-tight text-white/55 sm:mt-1 sm:text-xs">Design · Development · Delivery</p>
+                <p className="text-[11px] font-semibold leading-tight text-white sm:text-sm">Open to junior frontend roles</p>
+                <p className="mt-0.5 text-[10px] leading-tight text-white/55 sm:mt-1 sm:text-xs">Damanhur · Remote</p>
               </div>
               <span aria-hidden="true" className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent sm:h-10 sm:w-10">
                 <FiArrowDownRight />
